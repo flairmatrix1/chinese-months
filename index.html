@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183631">
+  <meta name="description" content="Карточки, чтение, порядок месяцев и диктант дат на китайском.">
+  <title>Месяцы по-китайски</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="game.js?v=2" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="masthead">
+      <span class="mark" lang="zh-Hans" aria-hidden="true">月</span>
+      <div>
+        <p class="eyebrow">Тренажёр китайского</p>
+        <h1>Месяцы по-китайски</h1>
+      </div>
+    </header>
+    <nav class="modes" aria-label="Режимы тренировки">
+      <button type="button" data-mode="study" aria-pressed="true">Карточки</button>
+      <button type="button" data-mode="read" aria-pressed="false">Чтение</button>
+      <button type="button" data-mode="listen" aria-pressed="false">Аудирование</button>
+      <button type="button" data-mode="order" aria-pressed="false">По порядку</button>
+      <button type="button" data-mode="dates" aria-pressed="false">Даты на слух</button>
+    </nav>
+    <section id="screen" aria-label="Задание"></section>
+    <p id="audio-status" class="audio-status" role="status"></p>
+  </main>
+</body>
+</html>
