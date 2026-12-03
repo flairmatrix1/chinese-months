@@ -102,25 +102,7 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -.035em; line-height: 
 .summary.date-intro { display: grid; justify-items: start; gap: .9rem; text-align: left; }
 .date-example { font-size: 1.15rem; line-height: 1.55; }
 .date-example [lang="zh-Hans"] { font-weight: 650; }
-.date-form {
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem;
-  margin: 1rem 0;
-}
-.date-field { display: grid; gap: .3rem; font-weight: 650; }
-.date-field input {
-  min-width: 0; width: 100%; min-height: 3.4rem; padding: .45rem .75rem;
-  border: 1px solid var(--line); border-radius: 11px; background: var(--card);
-  font: inherit; font-size: 1.15rem; color: var(--ink);
-}
-.date-field input:focus-visible { outline: 3px solid #357468; outline-offset: 2px; }
-.date-field input[aria-invalid="true"], .date-field input[data-result="wrong"] {
-  background: var(--red); border-color: #bb765f;
-}
-.date-field input[data-result="right"] { background: var(--green); border-color: #6caa79; }
-.date-form .primary { justify-self: start; }
-.date-error { grid-column: 1 / -1; color: #8a3824; }
-.date-error:empty { display: none; }
-.date-result [lang="zh-Hans"] { white-space: nowrap; }
+.answer-note [lang="zh-Hans"] { white-space: nowrap; }
 
 .result {
   min-height: 3.5rem; color: var(--muted); gap: .65rem;
